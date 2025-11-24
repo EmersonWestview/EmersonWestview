@@ -220,4 +220,4 @@ For setup issues, see `configuration/TROUBLESHOOTING.md`
 
 For architecture questions, see the docs folder (start with EW_02).
 
-For Akra team: Contact [your-email] for implementation details.
+For Akra team: Contact rmichaelbell@outlook.com for implementation details.
