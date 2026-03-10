@@ -1,4 +1,4 @@
-# Emerson Westview Financial
+# Emerson Financial
 
 **Status:** Pre-launch (Phase 0 — Documentation & Configuration)  
 **Team:** You + Akra (Tyrel & Joseph)  
@@ -8,7 +8,7 @@
 
 ## What Is This?
 
-Emerson Westview is a **modular financial research and alert system** that transforms:
+Emerson is a **modular financial research and alert system** that transforms:
 
 - **Screeners** (distressed credit, banking plumbing, industrial policy, quality equity)
 - **Triggers** (technical, fundamental, event-driven, macro)
